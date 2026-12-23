@@ -59,10 +59,9 @@ flowchart TD
 | 10 | Recursion and the Call Stack | [Start](10-recursion.md) |
 | 11 | Tower of Hanoi | [Start](11-tower-of-hanoi.md) |
 
-## Exam Support
+## Question bank
 
-- [Important Questions](important-questions.md)
-- [Viva Questions](viva-questions.md)
+- [Unit 2 questions and solutions](../QUESTION-BANK-SOLUTIONS.md#unit-2-linear-data-structuresarray-and-stack)
 
 ## Unit Learning Checklist
 

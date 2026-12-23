@@ -51,10 +51,9 @@ flowchart TD
 
 ---
 
-## Exam support
+## Question bank
 
-- [Important Questions](important-questions.md)
-- [Viva Questions](viva-questions.md)
+- [Unit 6 questions and solutions](../QUESTION-BANK-SOLUTIONS.md#unit-6-hashing-and-file-structure)
 
 ---
 

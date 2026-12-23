@@ -40,10 +40,9 @@ flowchart TD
 | 12 | Applications of Linked Lists | [Start](12-linked-list-applications.md) |
 | 13 | Student Record Linked List | [Start](13-student-record-linked-list.md) |
 
-## Exam support
+## Question bank
 
-- [Important Questions](important-questions.md)
-- [Viva Questions](viva-questions.md)
+- [Unit 3 questions and solutions](../QUESTION-BANK-SOLUTIONS.md#unit-3-linear-data-structuresqueue-and-linked-list)
 
 ## Learning checklist
 

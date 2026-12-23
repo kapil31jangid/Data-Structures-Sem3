@@ -28,10 +28,9 @@ flowchart TD
 | 5 | Asymptotic Notations | Bound comparison | [Start](05-asymptotic-notations.md) |
 | 6 | Complexity Examples | Linear-search flow | [Start](06-complexity-examples.md) |
 
-## Exam Support
+## Question bank
 
-- [Important Questions](important-questions.md)
-- [Viva Questions](viva-questions.md)
+- [Questions and solutions for all units](../QUESTION-BANK-SOLUTIONS.md#unit-1-introduction-to-data-structures)
 
 ## Learning Checklist
 
@@ -44,7 +43,7 @@ flowchart TD
 - [ ] Analyse linear search for all three input cases.
 
 > [!TIP]
-> Follow the numbered files in order. Use the question files after completing
+> Follow the numbered files in order. Use the question bank after completing
 > the six topics.
 
 **Next unit:** [Unit 2 - Array and Stack](../Unit-2-Array-and-Stack/)

@@ -1,6 +1,6 @@
 # 06 - Indexing Techniques
 
-**Unit 6 · CEM2003C Data Structures** · [← File Structure & Organization](05-file-structure-and-organization.md) · [Next: Important Questions →](important-questions.md)
+**Unit 6 · CEM2003C Data Structures** · [← File Structure & Organization](05-file-structure-and-organization.md) · [Unit index →](README.md)
 
 > **Source note:** Based on Chapter 6 (`Unit 6: Hashing & File Structure`), slides 43–54 of the faculty study material. Covers indexing concepts, storage and search calculations, and the three index classifications: **Primary Indexes (Indexed Sequential Files)**, **Clustering Indexes**, and **Secondary Indexes (Simple Index Files)**.
 
@@ -206,4 +206,4 @@ SECONDARY INDEX (Dense / Ordered)        DATA FILE (Unsorted on this field)
 | **Storage Space** | Very small | Moderate | Larger (stores entry for every record) |
 | **Search Time** | Fast ($\log_2 \text{Index Blocks} + 1$) | Fast | Slightly longer due to denser index file |
 
-**Next:** [Important Questions](important-questions.md)
+**Question bank:** [Unit 6 questions and solutions](../QUESTION-BANK-SOLUTIONS.md#unit-6-hashing-and-file-structure)

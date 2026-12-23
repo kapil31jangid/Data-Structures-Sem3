@@ -1,6 +1,6 @@
 # 12 - B+ Tree and Comparison with B-Tree
 
-**Unit 4 · CEM2003C Data Structures** · [← m-Way and B-Trees](11-m-way-and-b-trees.md) · [Next: Important Questions →](important-questions.md)
+**Unit 4 · CEM2003C Data Structures** · [← m-Way and B-Trees](11-m-way-and-b-trees.md) · [Unit index →](README.md)
 
 > **Source note:** Based on Chapter 4, slides 66–69. Covers the architecture, features, insertion/deletion principles of the **B+ Tree**, and the complete 8-point difference between B+ Trees and B-Trees.
 
@@ -75,4 +75,4 @@ graph TD
 | **7** | **Query Performance** | Better performance for range queries and bulk data retrieval. | Balanced performance for single individual search, insert, and delete operations. |
 | **8** | **Memory Usage** | Requires more memory for internal nodes (due to duplicated keys), but provides compact index blocks. | Requires less overall memory as keys and values are stored in the same node without duplication. |
 
-**Next:** [Important Questions](important-questions.md)
+**Question bank:** [Unit 4 questions and solutions](../QUESTION-BANK-SOLUTIONS.md#unit-4-non-linear-data-structurestree)

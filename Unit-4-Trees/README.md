@@ -49,10 +49,9 @@ flowchart TD
 | 11 | m-Way Search Trees and B-Trees | [Start](11-m-way-and-b-trees.md) |
 | 12 | B+ Tree and B-Tree Comparison | [Start](12-b-plus-tree.md) |
 
-## Exam support
+## Question bank
 
-- [Important Questions](important-questions.md)
-- [Viva Questions](viva-questions.md)
+- [Unit 4 questions and solutions](../QUESTION-BANK-SOLUTIONS.md#unit-4-non-linear-data-structurestree)
 
 ## Learning checklist
 

@@ -1,6 +1,6 @@
 # 12 - Applications of Graphs in Artificial Intelligence
 
-**Unit 5 · CEM2003C Data Structures** · [← Kruskal](11-kruskals-algorithm.md) · [Important Questions →](important-questions.md)
+**Unit 5 · CEM2003C Data Structures** · [← Kruskal](11-kruskals-algorithm.md) · [Unit index →](README.md)
 
 This is supplementary syllabus-aligned material: the PPT mentions network planning, routing and cluster analysis but does not develop AI examples.
 
@@ -38,4 +38,4 @@ flowchart LR
 
 > **Exam framing:** First name the vertices and edges, then say whether the graph is directed/weighted, and finally justify the selected algorithm.
 
-**Previous:** [Kruskal](11-kruskals-algorithm.md) · **Next:** [Important Questions](important-questions.md) · **Unit index:** [README](README.md)
+**Previous:** [Kruskal](11-kruskals-algorithm.md) · **Question bank:** [Unit 5 solutions](../QUESTION-BANK-SOLUTIONS.md#unit-5-nonlinear-data-structuresgraph) · **Unit index:** [README](README.md)

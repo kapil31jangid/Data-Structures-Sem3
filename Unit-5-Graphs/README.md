@@ -41,7 +41,7 @@ flowchart LR
 2. Trace BFS and DFS by hand, then compile their C programs.
 3. Separate shortest-path problems from minimum-spanning-tree problems.
 4. Practise Prim and Kruskal numerical questions.
-5. Use the [important questions](important-questions.md) and [viva questions](viva-questions.md) for revision.
+5. Use the [question bank solutions](../QUESTION-BANK-SOLUTIONS.md#unit-5-nonlinear-data-structuresgraph) for revision.
 
 ## Checklist
 

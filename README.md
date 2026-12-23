@@ -5,7 +5,7 @@
 ### B.Tech CSE • Student Learning Repository
 
 A complete, student-focused Data Structures resource for Semester 3 covering
-core concepts, C programs, lab practical preparation, viva revision, and exam support.
+core concepts, C programs, lab practical preparation, and question bank solutions.
 
 ![Course](https://img.shields.io/badge/Course-CEM2003C-blue)
 ![Semester](https://img.shields.io/badge/Semester-3-purple)
@@ -24,7 +24,7 @@ core concepts, C programs, lab practical preparation, viva revision, and exam su
 - [🧭 Unit Roadmap](#-unit-roadmap)
 - [📚 Theory Resources (Unit-wise)](#-theory-resources-unit-wise)
 - [🧪 Laboratory Practicals](#-laboratory-practicals)
-- [📝 Exam & Viva Preparation](#-exam--viva-preparation)
+- [📝 Question Bank Solutions](#-question-bank-solutions)
 - [🔁 Concept-to-Practice Workflow](#-concept-to-practice-workflow)
 - [🛤️ Recommended Study Path](#️-recommended-study-path)
 - [🗂️ Repository Structure](#️-repository-structure)
@@ -42,7 +42,7 @@ core concepts, C programs, lab practical preparation, viva revision, and exam su
 | Course Code | CEM2003C |
 | Semester | 3 |
 | Programme | B.Tech CSE |
-| Repository Purpose | Semester-long learning, coding practice, practical support, viva and exam revision |
+| Repository Purpose | Semester-long learning, coding practice, practical support, and question bank solutions |
 
 ---
 
@@ -53,7 +53,7 @@ By using this repository, students can:
 - Build fundamentals of linear and non-linear data structures
 - Understand algorithm efficiency using asymptotic analysis
 - Practice implementation-oriented learning through C programs
-- Prepare for lab practicals, viva questions, and end-semester revision
+- Prepare for lab practicals and revise with worked question bank solutions
 
 ---
 
@@ -101,12 +101,9 @@ Lab directory: [Lab-Manual](./Lab-Manual/)
 
 ---
 
-## 📝 Exam & Viva Preparation
+## 📝 Question Bank Solutions
 
-| Section | Link | Status |
-|---|---|---|
-| Exam Preparation | [Exam-Preparation](./Exam-Preparation/) | ⏳ Coming Soon |
-| Viva Preparation | [Viva-Preparation](./Viva-Preparation/) | ⏳ Coming Soon |
+The [question bank solutions](./QUESTION-BANK-SOLUTIONS.md) reproduce the questions from the supplied CEM2003C question bank and provide answers organized by unit. The source omits the weighted graph for one MST problem and the table size for one hashing problem; the solutions identify those missing inputs.
 
 ---
 
@@ -118,9 +115,8 @@ flowchart TD
     B --> C[Trace Algorithms]
     C --> D[Write/Practice C Programs]
     D --> E[Attempt Practical Problems]
-    E --> F[Revise Important Questions]
-    F --> G[Prepare Viva Answers]
-    G --> H[Exam Revision]
+    E --> F[Work Through Question Bank Solutions]
+    F --> G[Review Weak Topics]
 ```
 
 ---
@@ -130,7 +126,7 @@ flowchart TD
 1. Start from Unit 1 and move unit-by-unit in sequence.
 2. Complete topic notes and checklists inside each unit README.
 3. Practice implementation in C while studying each topic.
-4. Use important/viva question sets for quick revision.
+4. Use the question bank solutions for revision.
 5. Before exams, focus on weak units and practical problem patterns.
 
 ---
@@ -146,8 +142,7 @@ Data-Structures-Sem3/
 ├── Unit-5-Graphs/
 ├── Unit-6-Hashing-and-File-Structure/
 ├── Lab-Manual/
-├── Exam-Preparation/
-├── Viva-Preparation/
+├── QUESTION-BANK-SOLUTIONS.md
 ├── SYLLABUS.md
 ├── ROADMAP.md
 ├── CONTRIBUTING.md
@@ -165,7 +160,7 @@ To use this repository effectively:
 1. Browse unit folders in order.
 2. Open each unit README and follow topic links.
 3. Practice the covered algorithms/programs in C on your local compiler.
-4. Use exam/viva sections as revision checkpoints.
+4. Use the question bank solutions as revision checkpoints.
 
 ---
 
